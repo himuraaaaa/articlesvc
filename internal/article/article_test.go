@@ -2,6 +2,7 @@ package article_test
 
 import (
 	"context"
+	"encoding/base64"
 	"testing"
 	"time"
 
@@ -75,6 +76,10 @@ func TestCursorRoundTrip(t *testing.T) {
 	}
 	if _, err := article.DecodeCursor("!!bad"); err == nil {
 		t.Fatal("expected error")
+	}
+	malformed := base64.RawURLEncoding.EncodeToString([]byte("not-a-time\nabc"))
+	if _, err := article.DecodeCursor(malformed); err == nil {
+		t.Fatal("expected malformed timestamp error")
 	}
 }
 

@@ -1,0 +1,1448 @@
+﻿{
+    "took":  2453,
+    "timed_out":  false,
+    "_shards":  {
+                    "total":  3,
+                    "successful":  3,
+                    "skipped":  0,
+                    "failed":  0
+                },
+    "hits":  {
+                 "max_score":  null,
+                 "hits":  [
+                              {
+                                  "_index":  "articles",
+                                  "_id":  "ea7564d6d029ab72f9bf133f967fab73",
+                                  "_score":  null,
+                                  "_source":  {
+                                                  "id":  "ea7564d6d029ab72f9bf133f967fab73",
+                                                  "author_id":  "a6337",
+                                                  "author_name":  "Penulis 6337",
+                                                  "title":  "banjir school kesehatan",
+                                                  "body":  "sekolah market jakarta price harga energi harga technology jakarta energy price energy economy jakarta technology pemerintah energi ekonomi technology sekolah economy pemilu market jakarta pemerintah kesehatan economy banjir price sekolah banjir economy ekonomi technology technology flood pemerintah harga health energy",
+                                                  "created_at":  "2026-12-01T04:06:51.841641Z"
+                                              },
+                                  "sort":  [
+                                               1796098011841,
+                                               "ea7564d6d029ab72f9bf133f967fab73"
+                                           ]
+                              },
+                              {
+                                  "_index":  "articles",
+                                  "_id":  "93db8a8f8d97442309f656e7028375ed",
+                                  "_score":  null,
+                                  "_source":  {
+                                                  "id":  "93db8a8f8d97442309f656e7028375ed",
+                                                  "author_id":  "a9527",
+                                                  "author_name":  "Penulis 9527",
+                                                  "title":  "banjir school banjir",
+                                                  "body":  "ekonomi pemerintah kesehatan election sekolah market market harga kesehatan harga banjir market pemerintah energy kesehatan kesehatan pemilu energy energy banjir jakarta price school sekolah pemilu technology pemilu sekolah teknologi pemilu flood teknologi government pemerintah government election pemerintah pemerintah kesehatan pemilu",
+                                                  "created_at":  "2026-12-01T04:06:45.228147Z"
+                                              },
+                                  "sort":  [
+                                               1796098005228,
+                                               "93db8a8f8d97442309f656e7028375ed"
+                                           ]
+                              },
+                              {
+                                  "_index":  "articles",
+                                  "_id":  "012b79c4aecd0997976c6b5e8be212b7",
+                                  "_score":  null,
+                                  "_source":  {
+                                                  "id":  "012b79c4aecd0997976c6b5e8be212b7",
+                                                  "author_id":  "a9050",
+                                                  "author_name":  "Penulis 9050",
+                                                  "title":  "sekolah price jakarta",
+                                                  "body":  "kesehatan health kesehatan pemilu economy kesehatan ekonomi energy pemerintah teknologi pemerintah sekolah health teknologi election energi teknologi sekolah health economy government market flood teknologi price energi energy banjir election harga school energi pemerintah technology pemilu health sekolah sekolah energi harga",
+                                                  "created_at":  "2026-12-01T04:06:34.575663Z"
+                                              },
+                                  "sort":  [
+                                               1796097994575,
+                                               "012b79c4aecd0997976c6b5e8be212b7"
+                                           ]
+                              },
+                              {
+                                  "_index":  "articles",
+                                  "_id":  "241a21a75e9cd5732113c3167c4b0294",
+                                  "_score":  null,
+                                  "_source":  {
+                                                  "id":  "241a21a75e9cd5732113c3167c4b0294",
+                                                  "author_id":  "a12268",
+                                                  "author_name":  "Penulis 12268",
+                                                  "title":  "harga economy harga",
+                                                  "body":  "jakarta pemerintah school flood economy health price health sekolah ekonomi technology market kesehatan health pemerintah jakarta price pemilu flood energy harga ekonomi health teknologi price flood price banjir ekonomi energi economy energy banjir sekolah jakarta sekolah technology kesehatan energi technology",
+                                                  "created_at":  "2026-12-01T04:06:07.119788Z"
+                                              },
+                                  "sort":  [
+                                               1796097967119,
+                                               "241a21a75e9cd5732113c3167c4b0294"
+                                           ]
+                              },
+                              {
+                                  "_index":  "articles",
+                                  "_id":  "5126b8ae6c4bf995ffe03f5e87d33b88",
+                                  "_score":  null,
+                                  "_source":  {
+                                                  "id":  "5126b8ae6c4bf995ffe03f5e87d33b88",
+                                                  "author_id":  "a6499",
+                                                  "author_name":  "Penulis 6499",
+                                                  "title":  "pemerintah school banjir",
+                                                  "body":  "sekolah government energi pemerintah kesehatan banjir harga school market kesehatan pemilu flood banjir jakarta pemerintah flood kesehatan technology teknologi school jakarta harga kesehatan technology pemerintah pemerintah government health school pemerintah jakarta pemerintah government pemerintah health price pemilu banjir ekonomi price",
+                                                  "created_at":  "2026-12-01T04:06:01.07338Z"
+                                              },
+                                  "sort":  [
+                                               1796097961073,
+                                               "5126b8ae6c4bf995ffe03f5e87d33b88"
+                                           ]
+                              },
+                              {
+                                  "_index":  "articles",
+                                  "_id":  "27f4c810547e105cbde37914806166c0",
+                                  "_score":  null,
+                                  "_source":  {
+                                                  "id":  "27f4c810547e105cbde37914806166c0",
+                                                  "author_id":  "a240",
+                                                  "author_name":  "Penulis 240",
+                                                  "title":  "banjir market teknologi",
+                                                  "body":  "energi sekolah election banjir energy sekolah jakarta energi school energi jakarta ekonomi school school school banjir flood jakarta harga kesehatan economy health school kesehatan election election price economy harga technology pemilu government harga energy teknologi technology kesehatan ekonomi jakarta sekolah",
+                                                  "created_at":  "2026-12-01T04:05:41.649789Z"
+                                              },
+                                  "sort":  [
+                                               1796097941649,
+                                               "27f4c810547e105cbde37914806166c0"
+                                           ]
+                              },
+                              {
+                                  "_index":  "articles",
+                                  "_id":  "4b33066b6055a818979730442e358f19",
+                                  "_score":  null,
+                                  "_source":  {
+                                                  "id":  "4b33066b6055a818979730442e358f19",
+                                                  "author_id":  "syndicate",
+                                                  "author_name":  "Berita Syndikasi",
+                                                  "title":  "ekonomi price ekonomi",
+                                                  "body":  "banjir kesehatan flood sekolah school pemilu kesehatan energi pemerintah jakarta energy harga harga pemerintah ekonomi pemilu government government jakarta price economy election jakarta pemilu energy pemilu banjir government teknologi technology energy harga ekonomi harga energy kesehatan election jakarta energi banjir",
+                                                  "created_at":  "2026-12-01T04:05:03.199122Z"
+                                              },
+                                  "sort":  [
+                                               1796097903199,
+                                               "4b33066b6055a818979730442e358f19"
+                                           ]
+                              },
+                              {
+                                  "_index":  "articles",
+                                  "_id":  "38fb1d6c2b6fcdcb517d2429603cf1b2",
+                                  "_score":  null,
+                                  "_source":  {
+                                                  "id":  "38fb1d6c2b6fcdcb517d2429603cf1b2",
+                                                  "author_id":  "a10879",
+                                                  "author_name":  "Penulis 10879",
+                                                  "title":  "ekonomi election ekonomi",
+                                                  "body":  "market flood economy flood pemilu technology health jakarta technology kesehatan school economy sekolah economy sekolah banjir teknologi teknologi energi pemerintah energi flood energi energy market teknologi pemerintah jakarta energy price price energi technology energy energi banjir pemilu kesehatan energy market",
+                                                  "created_at":  "2026-12-01T04:04:38.182897Z"
+                                              },
+                                  "sort":  [
+                                               1796097878182,
+                                               "38fb1d6c2b6fcdcb517d2429603cf1b2"
+                                           ]
+                              },
+                              {
+                                  "_index":  "articles",
+                                  "_id":  "0980d98e422c37ac8c31e865405a6bf9",
+                                  "_score":  null,
+                                  "_source":  {
+                                                  "id":  "0980d98e422c37ac8c31e865405a6bf9",
+                                                  "author_id":  "syndicate",
+                                                  "author_name":  "Berita Syndikasi",
+                                                  "title":  "ekonomi price sekolah",
+                                                  "body":  "energi price government banjir ekonomi kesehatan price market ekonomi harga election economy energi harga ekonomi government price government election price sekolah technology energy election sekolah energy energy pemerintah pemilu jakarta technology sekolah health sekolah energi market technology energi government pemilu",
+                                                  "created_at":  "2026-12-01T04:04:28.661914Z"
+                                              },
+                                  "sort":  [
+                                               1796097868661,
+                                               "0980d98e422c37ac8c31e865405a6bf9"
+                                           ]
+                              },
+                              {
+                                  "_index":  "articles",
+                                  "_id":  "2b5eac06ce193bae0534448e55d36cb4",
+                                  "_score":  null,
+                                  "_source":  {
+                                                  "id":  "2b5eac06ce193bae0534448e55d36cb4",
+                                                  "author_id":  "syndicate",
+                                                  "author_name":  "Berita Syndikasi",
+                                                  "title":  "teknologi school banjir",
+                                                  "body":  "jakarta school banjir ekonomi market market banjir election health market market flood pemilu school flood sekolah kesehatan harga market ekonomi health harga flood election economy jakarta kesehatan banjir school energy economy pemerintah banjir pemerintah ekonomi technology market energi flood energy",
+                                                  "created_at":  "2026-12-01T04:04:02.613213Z"
+                                              },
+                                  "sort":  [
+                                               1796097842613,
+                                               "2b5eac06ce193bae0534448e55d36cb4"
+                                           ]
+                              },
+                              {
+                                  "_index":  "articles",
+                                  "_id":  "c3ca85c5f4267e87d6049f31c615984c",
+                                  "_score":  null,
+                                  "_source":  {
+                                                  "id":  "c3ca85c5f4267e87d6049f31c615984c",
+                                                  "author_id":  "a4745",
+                                                  "author_name":  "Penulis 4745",
+                                                  "title":  "pemilu energy pemilu",
+                                                  "body":  "jakarta jakarta jakarta ekonomi flood sekolah price flood energy economy banjir election technology election flood price jakarta ekonomi sekolah election teknologi kesehatan teknologi price kesehatan technology jakarta energi government economy banjir pemilu school school election energi price economy market teknologi",
+                                                  "created_at":  "2026-12-01T04:02:38.557005Z"
+                                              },
+                                  "sort":  [
+                                               1796097758557,
+                                               "c3ca85c5f4267e87d6049f31c615984c"
+                                           ]
+                              },
+                              {
+                                  "_index":  "articles",
+                                  "_id":  "687403a98aa37ddafec5f8575b1bb3d5",
+                                  "_score":  null,
+                                  "_source":  {
+                                                  "id":  "687403a98aa37ddafec5f8575b1bb3d5",
+                                                  "author_id":  "syndicate",
+                                                  "author_name":  "Berita Syndikasi",
+                                                  "title":  "teknologi government ekonomi",
+                                                  "body":  "sekolah energi school school flood price sekolah flood pemerintah government election school government flood market energi school teknologi market school election flood energy health sekolah technology flood price school technology ekonomi kesehatan price technology kesehatan flood election school economy sekolah",
+                                                  "created_at":  "2026-12-01T04:00:50.056434Z"
+                                              },
+                                  "sort":  [
+                                               1796097650056,
+                                               "687403a98aa37ddafec5f8575b1bb3d5"
+                                           ]
+                              },
+                              {
+                                  "_index":  "articles",
+                                  "_id":  "b57f171fe3f01b8b50c728e616d47561",
+                                  "_score":  null,
+                                  "_source":  {
+                                                  "id":  "b57f171fe3f01b8b50c728e616d47561",
+                                                  "author_id":  "a15096",
+                                                  "author_name":  "Penulis 15096",
+                                                  "title":  "ekonomi flood energi",
+                                                  "body":  "pemilu ekonomi banjir sekolah ekonomi technology election price ekonomi kesehatan ekonomi ekonomi technology sekolah health election pemerintah jakarta sekolah pemilu health health ekonomi school harga pemerintah kesehatan government school election government market sekolah market technology banjir price economy economy economy",
+                                                  "created_at":  "2026-12-01T03:59:39.518571Z"
+                                              },
+                                  "sort":  [
+                                               1796097579518,
+                                               "b57f171fe3f01b8b50c728e616d47561"
+                                           ]
+                              },
+                              {
+                                  "_index":  "articles",
+                                  "_id":  "d9e09e95e849d2a263dd8a3bf4ae22b1",
+                                  "_score":  null,
+                                  "_source":  {
+                                                  "id":  "d9e09e95e849d2a263dd8a3bf4ae22b1",
+                                                  "author_id":  "a5363",
+                                                  "author_name":  "Penulis 5363",
+                                                  "title":  "ekonomi school banjir",
+                                                  "body":  "ekonomi election government pemilu health flood school energi sekolah pemilu sekolah election pemilu election pemerintah pemerintah banjir technology flood price economy ekonomi price harga election health pemerintah technology technology banjir economy jakarta pemilu energi teknologi ekonomi teknologi government banjir kesehatan",
+                                                  "created_at":  "2026-12-01T03:58:45.473686Z"
+                                              },
+                                  "sort":  [
+                                               1796097525473,
+                                               "d9e09e95e849d2a263dd8a3bf4ae22b1"
+                                           ]
+                              },
+                              {
+                                  "_index":  "articles",
+                                  "_id":  "26c5729ecfc7023f6c76b9110d2b000b",
+                                  "_score":  null,
+                                  "_source":  {
+                                                  "id":  "26c5729ecfc7023f6c76b9110d2b000b",
+                                                  "author_id":  "a9029",
+                                                  "author_name":  "Penulis 9029",
+                                                  "title":  "energi school sekolah",
+                                                  "body":  "government economy price teknologi flood pemerintah market health technology government sekolah flood health harga pemilu school jakarta banjir kesehatan flood government pemilu technology health kesehatan government technology energy government technology school technology energy jakarta banjir market school teknologi economy energi",
+                                                  "created_at":  "2026-12-01T03:57:46.369246Z"
+                                              },
+                                  "sort":  [
+                                               1796097466369,
+                                               "26c5729ecfc7023f6c76b9110d2b000b"
+                                           ]
+                              },
+                              {
+                                  "_index":  "articles",
+                                  "_id":  "68697de1f40f4ccb1e7390d7ea4c5b24",
+                                  "_score":  null,
+                                  "_source":  {
+                                                  "id":  "68697de1f40f4ccb1e7390d7ea4c5b24",
+                                                  "author_id":  "a12777",
+                                                  "author_name":  "Penulis 12777",
+                                                  "title":  "sekolah energy harga",
+                                                  "body":  "energi energy economy flood health ekonomi economy jakarta pemilu school government energy health jakarta ekonomi technology flood health election economy jakarta government technology health kesehatan energi flood pemerintah ekonomi government flood ekonomi jakarta election price harga harga ekonomi energy ekonomi",
+                                                  "created_at":  "2026-12-01T03:56:38.910268Z"
+                                              },
+                                  "sort":  [
+                                               1796097398910,
+                                               "68697de1f40f4ccb1e7390d7ea4c5b24"
+                                           ]
+                              },
+                              {
+                                  "_index":  "articles",
+                                  "_id":  "2e4011e4883f04d0b99bbb834c40ddc8",
+                                  "_score":  null,
+                                  "_source":  {
+                                                  "id":  "2e4011e4883f04d0b99bbb834c40ddc8",
+                                                  "author_id":  "a16890",
+                                                  "author_name":  "Penulis 16890",
+                                                  "title":  "pemilu economy teknologi",
+                                                  "body":  "government pemerintah pemerintah price school energi energy market economy election jakarta market banjir kesehatan jakarta energi energi government sekolah kesehatan teknologi harga pemerintah school kesehatan school pemerintah pemilu pemerintah banjir ekonomi sekolah sekolah flood pemilu pemerintah pemilu price technology pemerintah",
+                                                  "created_at":  "2026-12-01T03:55:09.251396Z"
+                                              },
+                                  "sort":  [
+                                               1796097309251,
+                                               "2e4011e4883f04d0b99bbb834c40ddc8"
+                                           ]
+                              },
+                              {
+                                  "_index":  "articles",
+                                  "_id":  "a40ac96647981f7d4be0f0663c857c95",
+                                  "_score":  null,
+                                  "_source":  {
+                                                  "id":  "a40ac96647981f7d4be0f0663c857c95",
+                                                  "author_id":  "a12475",
+                                                  "author_name":  "Penulis 12475",
+                                                  "title":  "energi price pemilu",
+                                                  "body":  "kesehatan energi school pemerintah market ekonomi sekolah pemerintah market harga ekonomi kesehatan banjir ekonomi jakarta government market government energy market market health school technology market technology flood jakarta economy election pemilu school teknologi pemerintah teknologi kesehatan pemerintah energi school harga",
+                                                  "created_at":  "2026-12-01T03:54:49.406449Z"
+                                              },
+                                  "sort":  [
+                                               1796097289406,
+                                               "a40ac96647981f7d4be0f0663c857c95"
+                                           ]
+                              },
+                              {
+                                  "_index":  "articles",
+                                  "_id":  "0c6e85e4f1d1d8118c1c8cc7fb35aa85",
+                                  "_score":  null,
+                                  "_source":  {
+                                                  "id":  "0c6e85e4f1d1d8118c1c8cc7fb35aa85",
+                                                  "author_id":  "a15089",
+                                                  "author_name":  "Penulis 15089",
+                                                  "title":  "harga technology sekolah",
+                                                  "body":  "health harga economy health flood government government market kesehatan energy economy pemerintah election health technology technology pemerintah health government election energy health technology government election school school price sekolah election energy government pemerintah election kesehatan banjir health pemerintah price pemilu",
+                                                  "created_at":  "2026-12-01T03:54:42.429891Z"
+                                              },
+                                  "sort":  [
+                                               1796097282429,
+                                               "0c6e85e4f1d1d8118c1c8cc7fb35aa85"
+                                           ]
+                              },
+                              {
+                                  "_index":  "articles",
+                                  "_id":  "f4b79c4ee938cbcaf1f065988ffe57ed",
+                                  "_score":  null,
+                                  "_source":  {
+                                                  "id":  "f4b79c4ee938cbcaf1f065988ffe57ed",
+                                                  "author_id":  "a12527",
+                                                  "author_name":  "Penulis 12527",
+                                                  "title":  "energi election ekonomi",
+                                                  "body":  "banjir market energi economy jakarta sekolah energi flood teknologi kesehatan teknologi banjir energy flood jakarta pemerintah harga government technology ekonomi teknologi technology flood school price school energi technology energy ekonomi pemilu harga health ekonomi technology government pemilu banjir banjir health",
+                                                  "created_at":  "2026-12-01T03:54:33.172133Z"
+                                              },
+                                  "sort":  [
+                                               1796097273172,
+                                               "f4b79c4ee938cbcaf1f065988ffe57ed"
+                                           ]
+                              }
+                          ]
+             },
+    "profile":  {
+                    "shards":  [
+                                   {
+                                       "id":  "[MpBK9KMdSgGQr1oksI2LHg][articles][0]",
+                                       "node_id":  "MpBK9KMdSgGQr1oksI2LHg",
+                                       "shard_id":  0,
+                                       "index":  "articles",
+                                       "cluster":  "(local)",
+                                       "searches":  [
+                                                        {
+                                                            "query":  [
+                                                                          {
+                                                                              "type":  "ConstantScoreQuery",
+                                                                              "description":  "ConstantScore(title.en:banjir title.en:flood body:banjir body:flood title:banjir title:flood body.en:banjir body.en:flood)",
+                                                                              "time_in_nanos":  548614217,
+                                                                              "breakdown":  {
+                                                                                                "set_min_competitive_score_count":  0,
+                                                                                                "match_count":  0,
+                                                                                                "shallow_advance_count":  0,
+                                                                                                "set_min_competitive_score":  0,
+                                                                                                "next_doc":  192701643,
+                                                                                                "match":  0,
+                                                                                                "score_count":  0,
+                                                                                                "next_doc_count":  329584,
+                                                                                                "compute_max_score_count":  0,
+                                                                                                "compute_max_score":  0,
+                                                                                                "advance":  0,
+                                                                                                "advance_count":  0,
+                                                                                                "score":  0,
+                                                                                                "count_weight_count":  0,
+                                                                                                "build_scorer_count":  24,
+                                                                                                "create_weight":  160471940,
+                                                                                                "shallow_advance":  0,
+                                                                                                "count_weight":  0,
+                                                                                                "create_weight_count":  1,
+                                                                                                "build_scorer":  195440634
+                                                                                            },
+                                                                              "children":  [
+                                                                                               {
+                                                                                                   "type":  "BooleanQuery",
+                                                                                                   "description":  "title.en:banjir title.en:flood body:banjir body:flood title:banjir title:flood body.en:banjir body.en:flood",
+                                                                                                   "time_in_nanos":  502287132,
+                                                                                                   "breakdown":  {
+                                                                                                                     "set_min_competitive_score_count":  0,
+                                                                                                                     "match_count":  0,
+                                                                                                                     "shallow_advance_count":  0,
+                                                                                                                     "set_min_competitive_score":  0,
+                                                                                                                     "next_doc":  150022882,
+                                                                                                                     "match":  0,
+                                                                                                                     "score_count":  0,
+                                                                                                                     "next_doc_count":  329584,
+                                                                                                                     "compute_max_score_count":  0,
+                                                                                                                     "compute_max_score":  0,
+                                                                                                                     "advance":  0,
+                                                                                                                     "advance_count":  0,
+                                                                                                                     "score":  0,
+                                                                                                                     "count_weight_count":  0,
+                                                                                                                     "build_scorer_count":  24,
+                                                                                                                     "create_weight":  160418498,
+                                                                                                                     "shallow_advance":  0,
+                                                                                                                     "count_weight":  0,
+                                                                                                                     "create_weight_count":  1,
+                                                                                                                     "build_scorer":  191845752
+                                                                                                                 },
+                                                                                                   "children":  [
+                                                                                                                    {
+                                                                                                                        "type":  "TermQuery",
+                                                                                                                        "description":  "title.en:banjir",
+                                                                                                                        "time_in_nanos":  180941760,
+                                                                                                                        "breakdown":  {
+                                                                                                                                          "set_min_competitive_score_count":  0,
+                                                                                                                                          "match_count":  0,
+                                                                                                                                          "shallow_advance_count":  0,
+                                                                                                                                          "set_min_competitive_score":  0,
+                                                                                                                                          "next_doc":  8198213,
+                                                                                                                                          "match":  0,
+                                                                                                                                          "score_count":  0,
+                                                                                                                                          "next_doc_count":  63358,
+                                                                                                                                          "compute_max_score_count":  0,
+                                                                                                                                          "compute_max_score":  0,
+                                                                                                                                          "advance":  0,
+                                                                                                                                          "advance_count":  0,
+                                                                                                                                          "score":  0,
+                                                                                                                                          "count_weight_count":  0,
+                                                                                                                                          "build_scorer_count":  36,
+                                                                                                                                          "create_weight":  5784820,
+                                                                                                                                          "shallow_advance":  0,
+                                                                                                                                          "count_weight":  0,
+                                                                                                                                          "create_weight_count":  1,
+                                                                                                                                          "build_scorer":  166958727
+                                                                                                                                      }
+                                                                                                                    },
+                                                                                                                    {
+                                                                                                                        "type":  "TermQuery",
+                                                                                                                        "description":  "title.en:flood",
+                                                                                                                        "time_in_nanos":  4138033,
+                                                                                                                        "breakdown":  {
+                                                                                                                                          "set_min_competitive_score_count":  0,
+                                                                                                                                          "match_count":  0,
+                                                                                                                                          "shallow_advance_count":  0,
+                                                                                                                                          "set_min_competitive_score":  0,
+                                                                                                                                          "next_doc":  3007798,
+                                                                                                                                          "match":  0,
+                                                                                                                                          "score_count":  0,
+                                                                                                                                          "next_doc_count":  33317,
+                                                                                                                                          "compute_max_score_count":  0,
+                                                                                                                                          "compute_max_score":  0,
+                                                                                                                                          "advance":  0,
+                                                                                                                                          "advance_count":  0,
+                                                                                                                                          "score":  0,
+                                                                                                                                          "count_weight_count":  0,
+                                                                                                                                          "build_scorer_count":  36,
+                                                                                                                                          "create_weight":  21121,
+                                                                                                                                          "shallow_advance":  0,
+                                                                                                                                          "count_weight":  0,
+                                                                                                                                          "create_weight_count":  1,
+                                                                                                                                          "build_scorer":  1109114
+                                                                                                                                      }
+                                                                                                                    },
+                                                                                                                    {
+                                                                                                                        "type":  "TermQuery",
+                                                                                                                        "description":  "body:banjir",
+                                                                                                                        "time_in_nanos":  23351654,
+                                                                                                                        "breakdown":  {
+                                                                                                                                          "set_min_competitive_score_count":  0,
+                                                                                                                                          "match_count":  0,
+                                                                                                                                          "shallow_advance_count":  0,
+                                                                                                                                          "set_min_competitive_score":  0,
+                                                                                                                                          "next_doc":  22342147,
+                                                                                                                                          "match":  0,
+                                                                                                                                          "score_count":  0,
+                                                                                                                                          "next_doc_count":  290556,
+                                                                                                                                          "compute_max_score_count":  0,
+                                                                                                                                          "compute_max_score":  0,
+                                                                                                                                          "advance":  0,
+                                                                                                                                          "advance_count":  0,
+                                                                                                                                          "score":  0,
+                                                                                                                                          "count_weight_count":  0,
+                                                                                                                                          "build_scorer_count":  36,
+                                                                                                                                          "create_weight":  4138,
+                                                                                                                                          "shallow_advance":  0,
+                                                                                                                                          "count_weight":  0,
+                                                                                                                                          "create_weight_count":  1,
+                                                                                                                                          "build_scorer":  1005369
+                                                                                                                                      }
+                                                                                                                    },
+                                                                                                                    {
+                                                                                                                        "type":  "TermQuery",
+                                                                                                                        "description":  "body:flood",
+                                                                                                                        "time_in_nanos":  38152122,
+                                                                                                                        "breakdown":  {
+                                                                                                                                          "set_min_competitive_score_count":  0,
+                                                                                                                                          "match_count":  0,
+                                                                                                                                          "shallow_advance_count":  0,
+                                                                                                                                          "set_min_competitive_score":  0,
+                                                                                                                                          "next_doc":  37436307,
+                                                                                                                                          "match":  0,
+                                                                                                                                          "score_count":  0,
+                                                                                                                                          "next_doc_count":  290078,
+                                                                                                                                          "compute_max_score_count":  0,
+                                                                                                                                          "compute_max_score":  0,
+                                                                                                                                          "advance":  0,
+                                                                                                                                          "advance_count":  0,
+                                                                                                                                          "score":  0,
+                                                                                                                                          "count_weight_count":  0,
+                                                                                                                                          "build_scorer_count":  36,
+                                                                                                                                          "create_weight":  3657,
+                                                                                                                                          "shallow_advance":  0,
+                                                                                                                                          "count_weight":  0,
+                                                                                                                                          "create_weight_count":  1,
+                                                                                                                                          "build_scorer":  712158
+                                                                                                                                      }
+                                                                                                                    },
+                                                                                                                    {
+                                                                                                                        "type":  "TermQuery",
+                                                                                                                        "description":  "title:banjir",
+                                                                                                                        "time_in_nanos":  8417692,
+                                                                                                                        "breakdown":  {
+                                                                                                                                          "set_min_competitive_score_count":  0,
+                                                                                                                                          "match_count":  0,
+                                                                                                                                          "shallow_advance_count":  0,
+                                                                                                                                          "set_min_competitive_score":  0,
+                                                                                                                                          "next_doc":  7743032,
+                                                                                                                                          "match":  0,
+                                                                                                                                          "score_count":  0,
+                                                                                                                                          "next_doc_count":  63358,
+                                                                                                                                          "compute_max_score_count":  0,
+                                                                                                                                          "compute_max_score":  0,
+                                                                                                                                          "advance":  0,
+                                                                                                                                          "advance_count":  0,
+                                                                                                                                          "score":  0,
+                                                                                                                                          "count_weight_count":  0,
+                                                                                                                                          "build_scorer_count":  36,
+                                                                                                                                          "create_weight":  3377,
+                                                                                                                                          "shallow_advance":  0,
+                                                                                                                                          "count_weight":  0,
+                                                                                                                                          "create_weight_count":  1,
+                                                                                                                                          "build_scorer":  671283
+                                                                                                                                      }
+                                                                                                                    },
+                                                                                                                    {
+                                                                                                                        "type":  "TermQuery",
+                                                                                                                        "description":  "title:flood",
+                                                                                                                        "time_in_nanos":  3989040,
+                                                                                                                        "breakdown":  {
+                                                                                                                                          "set_min_competitive_score_count":  0,
+                                                                                                                                          "match_count":  0,
+                                                                                                                                          "shallow_advance_count":  0,
+                                                                                                                                          "set_min_competitive_score":  0,
+                                                                                                                                          "next_doc":  3421588,
+                                                                                                                                          "match":  0,
+                                                                                                                                          "score_count":  0,
+                                                                                                                                          "next_doc_count":  33317,
+                                                                                                                                          "compute_max_score_count":  0,
+                                                                                                                                          "compute_max_score":  0,
+                                                                                                                                          "advance":  0,
+                                                                                                                                          "advance_count":  0,
+                                                                                                                                          "score":  0,
+                                                                                                                                          "count_weight_count":  0,
+                                                                                                                                          "build_scorer_count":  36,
+                                                                                                                                          "create_weight":  3276,
+                                                                                                                                          "shallow_advance":  0,
+                                                                                                                                          "count_weight":  0,
+                                                                                                                                          "create_weight_count":  1,
+                                                                                                                                          "build_scorer":  564176
+                                                                                                                                      }
+                                                                                                                    },
+                                                                                                                    {
+                                                                                                                        "type":  "TermQuery",
+                                                                                                                        "description":  "body.en:banjir",
+                                                                                                                        "time_in_nanos":  39179837,
+                                                                                                                        "breakdown":  {
+                                                                                                                                          "set_min_competitive_score_count":  0,
+                                                                                                                                          "match_count":  0,
+                                                                                                                                          "shallow_advance_count":  0,
+                                                                                                                                          "set_min_competitive_score":  0,
+                                                                                                                                          "next_doc":  38223804,
+                                                                                                                                          "match":  0,
+                                                                                                                                          "score_count":  0,
+                                                                                                                                          "next_doc_count":  290556,
+                                                                                                                                          "compute_max_score_count":  0,
+                                                                                                                                          "compute_max_score":  0,
+                                                                                                                                          "advance":  0,
+                                                                                                                                          "advance_count":  0,
+                                                                                                                                          "score":  0,
+                                                                                                                                          "count_weight_count":  0,
+                                                                                                                                          "build_scorer_count":  36,
+                                                                                                                                          "create_weight":  3045,
+                                                                                                                                          "shallow_advance":  0,
+                                                                                                                                          "count_weight":  0,
+                                                                                                                                          "create_weight_count":  1,
+                                                                                                                                          "build_scorer":  952988
+                                                                                                                                      }
+                                                                                                                    },
+                                                                                                                    {
+                                                                                                                        "type":  "TermQuery",
+                                                                                                                        "description":  "body.en:flood",
+                                                                                                                        "time_in_nanos":  24846401,
+                                                                                                                        "breakdown":  {
+                                                                                                                                          "set_min_competitive_score_count":  0,
+                                                                                                                                          "match_count":  0,
+                                                                                                                                          "shallow_advance_count":  0,
+                                                                                                                                          "set_min_competitive_score":  0,
+                                                                                                                                          "next_doc":  24230985,
+                                                                                                                                          "match":  0,
+                                                                                                                                          "score_count":  0,
+                                                                                                                                          "next_doc_count":  290078,
+                                                                                                                                          "compute_max_score_count":  0,
+                                                                                                                                          "compute_max_score":  0,
+                                                                                                                                          "advance":  0,
+                                                                                                                                          "advance_count":  0,
+                                                                                                                                          "score":  0,
+                                                                                                                                          "count_weight_count":  0,
+                                                                                                                                          "build_scorer_count":  36,
+                                                                                                                                          "create_weight":  2856,
+                                                                                                                                          "shallow_advance":  0,
+                                                                                                                                          "count_weight":  0,
+                                                                                                                                          "create_weight_count":  1,
+                                                                                                                                          "build_scorer":  612560
+                                                                                                                                      }
+                                                                                                                    }
+                                                                                                                ]
+                                                                                               }
+                                                                                           ]
+                                                                          }
+                                                                      ],
+                                                            "rewrite_time":  2374617,
+                                                            "collector":  [
+                                                                              {
+                                                                                  "name":  "QueryPhaseCollector",
+                                                                                  "reason":  "search_query_phase",
+                                                                                  "time_in_nanos":  675897261,
+                                                                                  "children":  [
+                                                                                                   {
+                                                                                                       "name":  "SimpleFieldCollector",
+                                                                                                       "reason":  "search_top_hits",
+                                                                                                       "time_in_nanos":  606718241
+                                                                                                   }
+                                                                                               ]
+                                                                              }
+                                                                          ]
+                                                        }
+                                                    ],
+                                       "aggregations":  [
+
+                                                        ],
+                                       "fetch":  {
+                                                     "type":  "fetch",
+                                                     "description":  "",
+                                                     "time_in_nanos":  70723002,
+                                                     "breakdown":  {
+                                                                       "load_stored_fields":  6389440,
+                                                                       "load_source":  1010216,
+                                                                       "load_stored_fields_count":  10,
+                                                                       "next_reader_count":  1,
+                                                                       "load_source_count":  10,
+                                                                       "next_reader":  23078360
+                                                                   },
+                                                     "debug":  {
+                                                                   "stored_fields":  [
+                                                                                         "_id",
+                                                                                         "_routing",
+                                                                                         "_source"
+                                                                                     ]
+                                                               },
+                                                     "children":  [
+                                                                      {
+                                                                          "type":  "FetchFieldsPhase",
+                                                                          "description":  "",
+                                                                          "time_in_nanos":  17754112,
+                                                                          "breakdown":  {
+                                                                                            "process_count":  10,
+                                                                                            "process":  892103,
+                                                                                            "next_reader":  16862009,
+                                                                                            "next_reader_count":  1
+                                                                                        }
+                                                                      },
+                                                                      {
+                                                                          "type":  "FetchSourcePhase",
+                                                                          "description":  "",
+                                                                          "time_in_nanos":  178151,
+                                                                          "breakdown":  {
+                                                                                            "process_count":  10,
+                                                                                            "process":  177399,
+                                                                                            "next_reader":  752,
+                                                                                            "next_reader_count":  1
+                                                                                        },
+                                                                          "debug":  {
+                                                                                        "fast_path":  10
+                                                                                    }
+                                                                      },
+                                                                      {
+                                                                          "type":  "StoredFieldsPhase",
+                                                                          "description":  "",
+                                                                          "time_in_nanos":  36159,
+                                                                          "breakdown":  {
+                                                                                            "process_count":  10,
+                                                                                            "process":  33184,
+                                                                                            "next_reader":  2975,
+                                                                                            "next_reader_count":  1
+                                                                                        }
+                                                                      }
+                                                                  ]
+                                                 }
+                                   },
+                                   {
+                                       "id":  "[MpBK9KMdSgGQr1oksI2LHg][articles][1]",
+                                       "node_id":  "MpBK9KMdSgGQr1oksI2LHg",
+                                       "shard_id":  1,
+                                       "index":  "articles",
+                                       "cluster":  "(local)",
+                                       "searches":  [
+                                                        {
+                                                            "query":  [
+                                                                          {
+                                                                              "type":  "ConstantScoreQuery",
+                                                                              "description":  "ConstantScore(title.en:banjir title.en:flood body:banjir body:flood title:banjir title:flood body.en:banjir body.en:flood)",
+                                                                              "time_in_nanos":  544324065,
+                                                                              "breakdown":  {
+                                                                                                "set_min_competitive_score_count":  0,
+                                                                                                "match_count":  0,
+                                                                                                "shallow_advance_count":  0,
+                                                                                                "set_min_competitive_score":  0,
+                                                                                                "next_doc":  190169379,
+                                                                                                "match":  0,
+                                                                                                "score_count":  0,
+                                                                                                "next_doc_count":  329223,
+                                                                                                "compute_max_score_count":  0,
+                                                                                                "compute_max_score":  0,
+                                                                                                "advance":  0,
+                                                                                                "advance_count":  0,
+                                                                                                "score":  0,
+                                                                                                "count_weight_count":  0,
+                                                                                                "build_scorer_count":  22,
+                                                                                                "create_weight":  160503716,
+                                                                                                "shallow_advance":  0,
+                                                                                                "count_weight":  0,
+                                                                                                "create_weight_count":  1,
+                                                                                                "build_scorer":  193650970
+                                                                                            },
+                                                                              "children":  [
+                                                                                               {
+                                                                                                   "type":  "BooleanQuery",
+                                                                                                   "description":  "title.en:banjir title.en:flood body:banjir body:flood title:banjir title:flood body.en:banjir body.en:flood",
+                                                                                                   "time_in_nanos":  497162328,
+                                                                                                   "breakdown":  {
+                                                                                                                     "set_min_competitive_score_count":  0,
+                                                                                                                     "match_count":  0,
+                                                                                                                     "shallow_advance_count":  0,
+                                                                                                                     "set_min_competitive_score":  0,
+                                                                                                                     "next_doc":  146518396,
+                                                                                                                     "match":  0,
+                                                                                                                     "score_count":  0,
+                                                                                                                     "next_doc_count":  329223,
+                                                                                                                     "compute_max_score_count":  0,
+                                                                                                                     "compute_max_score":  0,
+                                                                                                                     "advance":  0,
+                                                                                                                     "advance_count":  0,
+                                                                                                                     "score":  0,
+                                                                                                                     "count_weight_count":  0,
+                                                                                                                     "build_scorer_count":  22,
+                                                                                                                     "create_weight":  160446717,
+                                                                                                                     "shallow_advance":  0,
+                                                                                                                     "count_weight":  0,
+                                                                                                                     "create_weight_count":  1,
+                                                                                                                     "build_scorer":  190197215
+                                                                                                                 },
+                                                                                                   "children":  [
+                                                                                                                    {
+                                                                                                                        "type":  "TermQuery",
+                                                                                                                        "description":  "title.en:banjir",
+                                                                                                                        "time_in_nanos":  179623378,
+                                                                                                                        "breakdown":  {
+                                                                                                                                          "set_min_competitive_score_count":  0,
+                                                                                                                                          "match_count":  0,
+                                                                                                                                          "shallow_advance_count":  0,
+                                                                                                                                          "set_min_competitive_score":  0,
+                                                                                                                                          "next_doc":  9341876,
+                                                                                                                                          "match":  0,
+                                                                                                                                          "score_count":  0,
+                                                                                                                                          "next_doc_count":  63356,
+                                                                                                                                          "compute_max_score_count":  0,
+                                                                                                                                          "compute_max_score":  0,
+                                                                                                                                          "advance":  0,
+                                                                                                                                          "advance_count":  0,
+                                                                                                                                          "score":  0,
+                                                                                                                                          "count_weight_count":  0,
+                                                                                                                                          "build_scorer_count":  33,
+                                                                                                                                          "create_weight":  5704068,
+                                                                                                                                          "shallow_advance":  0,
+                                                                                                                                          "count_weight":  0,
+                                                                                                                                          "create_weight_count":  1,
+                                                                                                                                          "build_scorer":  164577434
+                                                                                                                                      }
+                                                                                                                    },
+                                                                                                                    {
+                                                                                                                        "type":  "TermQuery",
+                                                                                                                        "description":  "title.en:flood",
+                                                                                                                        "time_in_nanos":  4004481,
+                                                                                                                        "breakdown":  {
+                                                                                                                                          "set_min_competitive_score_count":  0,
+                                                                                                                                          "match_count":  0,
+                                                                                                                                          "shallow_advance_count":  0,
+                                                                                                                                          "set_min_competitive_score":  0,
+                                                                                                                                          "next_doc":  3236115,
+                                                                                                                                          "match":  0,
+                                                                                                                                          "score_count":  0,
+                                                                                                                                          "next_doc_count":  33095,
+                                                                                                                                          "compute_max_score_count":  0,
+                                                                                                                                          "compute_max_score":  0,
+                                                                                                                                          "advance":  0,
+                                                                                                                                          "advance_count":  0,
+                                                                                                                                          "score":  0,
+                                                                                                                                          "count_weight_count":  0,
+                                                                                                                                          "build_scorer_count":  33,
+                                                                                                                                          "create_weight":  12725,
+                                                                                                                                          "shallow_advance":  0,
+                                                                                                                                          "count_weight":  0,
+                                                                                                                                          "create_weight_count":  1,
+                                                                                                                                          "build_scorer":  755641
+                                                                                                                                      }
+                                                                                                                    },
+                                                                                                                    {
+                                                                                                                        "type":  "TermQuery",
+                                                                                                                        "description":  "body:banjir",
+                                                                                                                        "time_in_nanos":  26274487,
+                                                                                                                        "breakdown":  {
+                                                                                                                                          "set_min_competitive_score_count":  0,
+                                                                                                                                          "match_count":  0,
+                                                                                                                                          "shallow_advance_count":  0,
+                                                                                                                                          "set_min_competitive_score":  0,
+                                                                                                                                          "next_doc":  25208584,
+                                                                                                                                          "match":  0,
+                                                                                                                                          "score_count":  0,
+                                                                                                                                          "next_doc_count":  289881,
+                                                                                                                                          "compute_max_score_count":  0,
+                                                                                                                                          "compute_max_score":  0,
+                                                                                                                                          "advance":  0,
+                                                                                                                                          "advance_count":  0,
+                                                                                                                                          "score":  0,
+                                                                                                                                          "count_weight_count":  0,
+                                                                                                                                          "build_scorer_count":  33,
+                                                                                                                                          "create_weight":  4138,
+                                                                                                                                          "shallow_advance":  0,
+                                                                                                                                          "count_weight":  0,
+                                                                                                                                          "create_weight_count":  1,
+                                                                                                                                          "build_scorer":  1061765
+                                                                                                                                      }
+                                                                                                                    },
+                                                                                                                    {
+                                                                                                                        "type":  "TermQuery",
+                                                                                                                        "description":  "body:flood",
+                                                                                                                        "time_in_nanos":  24955818,
+                                                                                                                        "breakdown":  {
+                                                                                                                                          "set_min_competitive_score_count":  0,
+                                                                                                                                          "match_count":  0,
+                                                                                                                                          "shallow_advance_count":  0,
+                                                                                                                                          "set_min_competitive_score":  0,
+                                                                                                                                          "next_doc":  23885514,
+                                                                                                                                          "match":  0,
+                                                                                                                                          "score_count":  0,
+                                                                                                                                          "next_doc_count":  289968,
+                                                                                                                                          "compute_max_score_count":  0,
+                                                                                                                                          "compute_max_score":  0,
+                                                                                                                                          "advance":  0,
+                                                                                                                                          "advance_count":  0,
+                                                                                                                                          "score":  0,
+                                                                                                                                          "count_weight_count":  0,
+                                                                                                                                          "build_scorer_count":  33,
+                                                                                                                                          "create_weight":  3427,
+                                                                                                                                          "shallow_advance":  0,
+                                                                                                                                          "count_weight":  0,
+                                                                                                                                          "create_weight_count":  1,
+                                                                                                                                          "build_scorer":  1066877
+                                                                                                                                      }
+                                                                                                                    },
+                                                                                                                    {
+                                                                                                                        "type":  "TermQuery",
+                                                                                                                        "description":  "title:banjir",
+                                                                                                                        "time_in_nanos":  8384595,
+                                                                                                                        "breakdown":  {
+                                                                                                                                          "set_min_competitive_score_count":  0,
+                                                                                                                                          "match_count":  0,
+                                                                                                                                          "shallow_advance_count":  0,
+                                                                                                                                          "set_min_competitive_score":  0,
+                                                                                                                                          "next_doc":  7697993,
+                                                                                                                                          "match":  0,
+                                                                                                                                          "score_count":  0,
+                                                                                                                                          "next_doc_count":  63356,
+                                                                                                                                          "compute_max_score_count":  0,
+                                                                                                                                          "compute_max_score":  0,
+                                                                                                                                          "advance":  0,
+                                                                                                                                          "advance_count":  0,
+                                                                                                                                          "score":  0,
+                                                                                                                                          "count_weight_count":  0,
+                                                                                                                                          "build_scorer_count":  33,
+                                                                                                                                          "create_weight":  3316,
+                                                                                                                                          "shallow_advance":  0,
+                                                                                                                                          "count_weight":  0,
+                                                                                                                                          "create_weight_count":  1,
+                                                                                                                                          "build_scorer":  683286
+                                                                                                                                      }
+                                                                                                                    },
+                                                                                                                    {
+                                                                                                                        "type":  "TermQuery",
+                                                                                                                        "description":  "title:flood",
+                                                                                                                        "time_in_nanos":  3534831,
+                                                                                                                        "breakdown":  {
+                                                                                                                                          "set_min_competitive_score_count":  0,
+                                                                                                                                          "match_count":  0,
+                                                                                                                                          "shallow_advance_count":  0,
+                                                                                                                                          "set_min_competitive_score":  0,
+                                                                                                                                          "next_doc":  2924076,
+                                                                                                                                          "match":  0,
+                                                                                                                                          "score_count":  0,
+                                                                                                                                          "next_doc_count":  33095,
+                                                                                                                                          "compute_max_score_count":  0,
+                                                                                                                                          "compute_max_score":  0,
+                                                                                                                                          "advance":  0,
+                                                                                                                                          "advance_count":  0,
+                                                                                                                                          "score":  0,
+                                                                                                                                          "count_weight_count":  0,
+                                                                                                                                          "build_scorer_count":  33,
+                                                                                                                                          "create_weight":  3196,
+                                                                                                                                          "shallow_advance":  0,
+                                                                                                                                          "count_weight":  0,
+                                                                                                                                          "create_weight_count":  1,
+                                                                                                                                          "build_scorer":  607559
+                                                                                                                                      }
+                                                                                                                    },
+                                                                                                                    {
+                                                                                                                        "type":  "TermQuery",
+                                                                                                                        "description":  "body.en:banjir",
+                                                                                                                        "time_in_nanos":  24338961,
+                                                                                                                        "breakdown":  {
+                                                                                                                                          "set_min_competitive_score_count":  0,
+                                                                                                                                          "match_count":  0,
+                                                                                                                                          "shallow_advance_count":  0,
+                                                                                                                                          "set_min_competitive_score":  0,
+                                                                                                                                          "next_doc":  23714655,
+                                                                                                                                          "match":  0,
+                                                                                                                                          "score_count":  0,
+                                                                                                                                          "next_doc_count":  289881,
+                                                                                                                                          "compute_max_score_count":  0,
+                                                                                                                                          "compute_max_score":  0,
+                                                                                                                                          "advance":  0,
+                                                                                                                                          "advance_count":  0,
+                                                                                                                                          "score":  0,
+                                                                                                                                          "count_weight_count":  0,
+                                                                                                                                          "build_scorer_count":  33,
+                                                                                                                                          "create_weight":  3025,
+                                                                                                                                          "shallow_advance":  0,
+                                                                                                                                          "count_weight":  0,
+                                                                                                                                          "create_weight_count":  1,
+                                                                                                                                          "build_scorer":  621281
+                                                                                                                                      }
+                                                                                                                    },
+                                                                                                                    {
+                                                                                                                        "type":  "TermQuery",
+                                                                                                                        "description":  "body.en:flood",
+                                                                                                                        "time_in_nanos":  27105221,
+                                                                                                                        "breakdown":  {
+                                                                                                                                          "set_min_competitive_score_count":  0,
+                                                                                                                                          "match_count":  0,
+                                                                                                                                          "shallow_advance_count":  0,
+                                                                                                                                          "set_min_competitive_score":  0,
+                                                                                                                                          "next_doc":  25285900,
+                                                                                                                                          "match":  0,
+                                                                                                                                          "score_count":  0,
+                                                                                                                                          "next_doc_count":  289968,
+                                                                                                                                          "compute_max_score_count":  0,
+                                                                                                                                          "compute_max_score":  0,
+                                                                                                                                          "advance":  0,
+                                                                                                                                          "advance_count":  0,
+                                                                                                                                          "score":  0,
+                                                                                                                                          "count_weight_count":  0,
+                                                                                                                                          "build_scorer_count":  33,
+                                                                                                                                          "create_weight":  2806,
+                                                                                                                                          "shallow_advance":  0,
+                                                                                                                                          "count_weight":  0,
+                                                                                                                                          "create_weight_count":  1,
+                                                                                                                                          "build_scorer":  1816515
+                                                                                                                                      }
+                                                                                                                    }
+                                                                                                                ]
+                                                                                               }
+                                                                                           ]
+                                                                          }
+                                                                      ],
+                                                            "rewrite_time":  2317861,
+                                                            "collector":  [
+                                                                              {
+                                                                                  "name":  "QueryPhaseCollector",
+                                                                                  "reason":  "search_query_phase",
+                                                                                  "time_in_nanos":  668866626,
+                                                                                  "children":  [
+                                                                                                   {
+                                                                                                       "name":  "SimpleFieldCollector",
+                                                                                                       "reason":  "search_top_hits",
+                                                                                                       "time_in_nanos":  600196596
+                                                                                                   }
+                                                                                               ]
+                                                                              }
+                                                                          ]
+                                                        }
+                                                    ],
+                                       "aggregations":  [
+
+                                                        ],
+                                       "fetch":  {
+                                                     "type":  "fetch",
+                                                     "description":  "",
+                                                     "time_in_nanos":  68861023,
+                                                     "breakdown":  {
+                                                                       "load_stored_fields":  5158579,
+                                                                       "load_source":  1069881,
+                                                                       "load_stored_fields_count":  6,
+                                                                       "next_reader_count":  1,
+                                                                       "load_source_count":  6,
+                                                                       "next_reader":  23085042
+                                                                   },
+                                                     "debug":  {
+                                                                   "stored_fields":  [
+                                                                                         "_id",
+                                                                                         "_routing",
+                                                                                         "_source"
+                                                                                     ]
+                                                               },
+                                                     "children":  [
+                                                                      {
+                                                                          "type":  "FetchFieldsPhase",
+                                                                          "description":  "",
+                                                                          "time_in_nanos":  17481554,
+                                                                          "breakdown":  {
+                                                                                            "process_count":  6,
+                                                                                            "process":  631839,
+                                                                                            "next_reader":  16849715,
+                                                                                            "next_reader_count":  1
+                                                                                        }
+                                                                      },
+                                                                      {
+                                                                          "type":  "FetchSourcePhase",
+                                                                          "description":  "",
+                                                                          "time_in_nanos":  129026,
+                                                                          "breakdown":  {
+                                                                                            "process_count":  6,
+                                                                                            "process":  127934,
+                                                                                            "next_reader":  1092,
+                                                                                            "next_reader_count":  1
+                                                                                        },
+                                                                          "debug":  {
+                                                                                        "fast_path":  6
+                                                                                    }
+                                                                      },
+                                                                      {
+                                                                          "type":  "StoredFieldsPhase",
+                                                                          "description":  "",
+                                                                          "time_in_nanos":  9979,
+                                                                          "breakdown":  {
+                                                                                            "process_count":  6,
+                                                                                            "process":  6903,
+                                                                                            "next_reader":  3076,
+                                                                                            "next_reader_count":  1
+                                                                                        }
+                                                                      }
+                                                                  ]
+                                                 }
+                                   },
+                                   {
+                                       "id":  "[MpBK9KMdSgGQr1oksI2LHg][articles][2]",
+                                       "node_id":  "MpBK9KMdSgGQr1oksI2LHg",
+                                       "shard_id":  2,
+                                       "index":  "articles",
+                                       "cluster":  "(local)",
+                                       "searches":  [
+                                                        {
+                                                            "query":  [
+                                                                          {
+                                                                              "type":  "ConstantScoreQuery",
+                                                                              "description":  "ConstantScore(title.en:banjir title.en:flood body:banjir body:flood title:banjir title:flood body.en:banjir body.en:flood)",
+                                                                              "time_in_nanos":  555138859,
+                                                                              "breakdown":  {
+                                                                                                "set_min_competitive_score_count":  0,
+                                                                                                "match_count":  0,
+                                                                                                "shallow_advance_count":  0,
+                                                                                                "set_min_competitive_score":  0,
+                                                                                                "next_doc":  199685823,
+                                                                                                "match":  0,
+                                                                                                "score_count":  0,
+                                                                                                "next_doc_count":  330216,
+                                                                                                "compute_max_score_count":  0,
+                                                                                                "compute_max_score":  0,
+                                                                                                "advance":  0,
+                                                                                                "advance_count":  0,
+                                                                                                "score":  0,
+                                                                                                "count_weight_count":  0,
+                                                                                                "build_scorer_count":  22,
+                                                                                                "create_weight":  160763139,
+                                                                                                "shallow_advance":  0,
+                                                                                                "count_weight":  0,
+                                                                                                "create_weight_count":  1,
+                                                                                                "build_scorer":  194689897
+                                                                                            },
+                                                                              "children":  [
+                                                                                               {
+                                                                                                   "type":  "BooleanQuery",
+                                                                                                   "description":  "title.en:banjir title.en:flood body:banjir body:flood title:banjir title:flood body.en:banjir body.en:flood",
+                                                                                                   "time_in_nanos":  508237822,
+                                                                                                   "breakdown":  {
+                                                                                                                     "set_min_competitive_score_count":  0,
+                                                                                                                     "match_count":  0,
+                                                                                                                     "shallow_advance_count":  0,
+                                                                                                                     "set_min_competitive_score":  0,
+                                                                                                                     "next_doc":  156417757,
+                                                                                                                     "match":  0,
+                                                                                                                     "score_count":  0,
+                                                                                                                     "next_doc_count":  330216,
+                                                                                                                     "compute_max_score_count":  0,
+                                                                                                                     "compute_max_score":  0,
+                                                                                                                     "advance":  0,
+                                                                                                                     "advance_count":  0,
+                                                                                                                     "score":  0,
+                                                                                                                     "count_weight_count":  0,
+                                                                                                                     "build_scorer_count":  22,
+                                                                                                                     "create_weight":  160701381,
+                                                                                                                     "shallow_advance":  0,
+                                                                                                                     "count_weight":  0,
+                                                                                                                     "create_weight_count":  1,
+                                                                                                                     "build_scorer":  191118684
+                                                                                                                 },
+                                                                                                   "children":  [
+                                                                                                                    {
+                                                                                                                        "type":  "TermQuery",
+                                                                                                                        "description":  "title.en:banjir",
+                                                                                                                        "time_in_nanos":  177323140,
+                                                                                                                        "breakdown":  {
+                                                                                                                                          "set_min_competitive_score_count":  0,
+                                                                                                                                          "match_count":  0,
+                                                                                                                                          "shallow_advance_count":  0,
+                                                                                                                                          "set_min_competitive_score":  0,
+                                                                                                                                          "next_doc":  5372631,
+                                                                                                                                          "match":  0,
+                                                                                                                                          "score_count":  0,
+                                                                                                                                          "next_doc_count":  63726,
+                                                                                                                                          "compute_max_score_count":  0,
+                                                                                                                                          "compute_max_score":  0,
+                                                                                                                                          "advance":  0,
+                                                                                                                                          "advance_count":  0,
+                                                                                                                                          "score":  0,
+                                                                                                                                          "count_weight_count":  0,
+                                                                                                                                          "build_scorer_count":  33,
+                                                                                                                                          "create_weight":  5635717,
+                                                                                                                                          "shallow_advance":  0,
+                                                                                                                                          "count_weight":  0,
+                                                                                                                                          "create_weight_count":  1,
+                                                                                                                                          "build_scorer":  166314792
+                                                                                                                                      }
+                                                                                                                    },
+                                                                                                                    {
+                                                                                                                        "type":  "TermQuery",
+                                                                                                                        "description":  "title.en:flood",
+                                                                                                                        "time_in_nanos":  3838125,
+                                                                                                                        "breakdown":  {
+                                                                                                                                          "set_min_competitive_score_count":  0,
+                                                                                                                                          "match_count":  0,
+                                                                                                                                          "shallow_advance_count":  0,
+                                                                                                                                          "set_min_competitive_score":  0,
+                                                                                                                                          "next_doc":  2876596,
+                                                                                                                                          "match":  0,
+                                                                                                                                          "score_count":  0,
+                                                                                                                                          "next_doc_count":  33249,
+                                                                                                                                          "compute_max_score_count":  0,
+                                                                                                                                          "compute_max_score":  0,
+                                                                                                                                          "advance":  0,
+                                                                                                                                          "advance_count":  0,
+                                                                                                                                          "score":  0,
+                                                                                                                                          "count_weight_count":  0,
+                                                                                                                                          "build_scorer_count":  33,
+                                                                                                                                          "create_weight":  21191,
+                                                                                                                                          "shallow_advance":  0,
+                                                                                                                                          "count_weight":  0,
+                                                                                                                                          "create_weight_count":  1,
+                                                                                                                                          "build_scorer":  940338
+                                                                                                                                      }
+                                                                                                                    },
+                                                                                                                    {
+                                                                                                                        "type":  "TermQuery",
+                                                                                                                        "description":  "body:banjir",
+                                                                                                                        "time_in_nanos":  23484090,
+                                                                                                                        "breakdown":  {
+                                                                                                                                          "set_min_competitive_score_count":  0,
+                                                                                                                                          "match_count":  0,
+                                                                                                                                          "shallow_advance_count":  0,
+                                                                                                                                          "set_min_competitive_score":  0,
+                                                                                                                                          "next_doc":  22233524,
+                                                                                                                                          "match":  0,
+                                                                                                                                          "score_count":  0,
+                                                                                                                                          "next_doc_count":  290703,
+                                                                                                                                          "compute_max_score_count":  0,
+                                                                                                                                          "compute_max_score":  0,
+                                                                                                                                          "advance":  0,
+                                                                                                                                          "advance_count":  0,
+                                                                                                                                          "score":  0,
+                                                                                                                                          "count_weight_count":  0,
+                                                                                                                                          "build_scorer_count":  33,
+                                                                                                                                          "create_weight":  4108,
+                                                                                                                                          "shallow_advance":  0,
+                                                                                                                                          "count_weight":  0,
+                                                                                                                                          "create_weight_count":  1,
+                                                                                                                                          "build_scorer":  1246458
+                                                                                                                                      }
+                                                                                                                    },
+                                                                                                                    {
+                                                                                                                        "type":  "TermQuery",
+                                                                                                                        "description":  "body:flood",
+                                                                                                                        "time_in_nanos":  24288088,
+                                                                                                                        "breakdown":  {
+                                                                                                                                          "set_min_competitive_score_count":  0,
+                                                                                                                                          "match_count":  0,
+                                                                                                                                          "shallow_advance_count":  0,
+                                                                                                                                          "set_min_competitive_score":  0,
+                                                                                                                                          "next_doc":  23602972,
+                                                                                                                                          "match":  0,
+                                                                                                                                          "score_count":  0,
+                                                                                                                                          "next_doc_count":  290777,
+                                                                                                                                          "compute_max_score_count":  0,
+                                                                                                                                          "compute_max_score":  0,
+                                                                                                                                          "advance":  0,
+                                                                                                                                          "advance_count":  0,
+                                                                                                                                          "score":  0,
+                                                                                                                                          "count_weight_count":  0,
+                                                                                                                                          "build_scorer_count":  33,
+                                                                                                                                          "create_weight":  7975,
+                                                                                                                                          "shallow_advance":  0,
+                                                                                                                                          "count_weight":  0,
+                                                                                                                                          "create_weight_count":  1,
+                                                                                                                                          "build_scorer":  677141
+                                                                                                                                      }
+                                                                                                                    },
+                                                                                                                    {
+                                                                                                                        "type":  "TermQuery",
+                                                                                                                        "description":  "title:banjir",
+                                                                                                                        "time_in_nanos":  6697316,
+                                                                                                                        "breakdown":  {
+                                                                                                                                          "set_min_competitive_score_count":  0,
+                                                                                                                                          "match_count":  0,
+                                                                                                                                          "shallow_advance_count":  0,
+                                                                                                                                          "set_min_competitive_score":  0,
+                                                                                                                                          "next_doc":  5762802,
+                                                                                                                                          "match":  0,
+                                                                                                                                          "score_count":  0,
+                                                                                                                                          "next_doc_count":  63726,
+                                                                                                                                          "compute_max_score_count":  0,
+                                                                                                                                          "compute_max_score":  0,
+                                                                                                                                          "advance":  0,
+                                                                                                                                          "advance_count":  0,
+                                                                                                                                          "score":  0,
+                                                                                                                                          "count_weight_count":  0,
+                                                                                                                                          "build_scorer_count":  33,
+                                                                                                                                          "create_weight":  4428,
+                                                                                                                                          "shallow_advance":  0,
+                                                                                                                                          "count_weight":  0,
+                                                                                                                                          "create_weight_count":  1,
+                                                                                                                                          "build_scorer":  930086
+                                                                                                                                      }
+                                                                                                                    },
+                                                                                                                    {
+                                                                                                                        "type":  "TermQuery",
+                                                                                                                        "description":  "title:flood",
+                                                                                                                        "time_in_nanos":  4606458,
+                                                                                                                        "breakdown":  {
+                                                                                                                                          "set_min_competitive_score_count":  0,
+                                                                                                                                          "match_count":  0,
+                                                                                                                                          "shallow_advance_count":  0,
+                                                                                                                                          "set_min_competitive_score":  0,
+                                                                                                                                          "next_doc":  3906572,
+                                                                                                                                          "match":  0,
+                                                                                                                                          "score_count":  0,
+                                                                                                                                          "next_doc_count":  33249,
+                                                                                                                                          "compute_max_score_count":  0,
+                                                                                                                                          "compute_max_score":  0,
+                                                                                                                                          "advance":  0,
+                                                                                                                                          "advance_count":  0,
+                                                                                                                                          "score":  0,
+                                                                                                                                          "count_weight_count":  0,
+                                                                                                                                          "build_scorer_count":  33,
+                                                                                                                                          "create_weight":  4479,
+                                                                                                                                          "shallow_advance":  0,
+                                                                                                                                          "count_weight":  0,
+                                                                                                                                          "create_weight_count":  1,
+                                                                                                                                          "build_scorer":  695407
+                                                                                                                                      }
+                                                                                                                    },
+                                                                                                                    {
+                                                                                                                        "type":  "TermQuery",
+                                                                                                                        "description":  "body.en:banjir",
+                                                                                                                        "time_in_nanos":  22963641,
+                                                                                                                        "breakdown":  {
+                                                                                                                                          "set_min_competitive_score_count":  0,
+                                                                                                                                          "match_count":  0,
+                                                                                                                                          "shallow_advance_count":  0,
+                                                                                                                                          "set_min_competitive_score":  0,
+                                                                                                                                          "next_doc":  22473020,
+                                                                                                                                          "match":  0,
+                                                                                                                                          "score_count":  0,
+                                                                                                                                          "next_doc_count":  290703,
+                                                                                                                                          "compute_max_score_count":  0,
+                                                                                                                                          "compute_max_score":  0,
+                                                                                                                                          "advance":  0,
+                                                                                                                                          "advance_count":  0,
+                                                                                                                                          "score":  0,
+                                                                                                                                          "count_weight_count":  0,
+                                                                                                                                          "build_scorer_count":  33,
+                                                                                                                                          "create_weight":  4368,
+                                                                                                                                          "shallow_advance":  0,
+                                                                                                                                          "count_weight":  0,
+                                                                                                                                          "create_weight_count":  1,
+                                                                                                                                          "build_scorer":  486253
+                                                                                                                                      }
+                                                                                                                    },
+                                                                                                                    {
+                                                                                                                        "type":  "TermQuery",
+                                                                                                                        "description":  "body.en:flood",
+                                                                                                                        "time_in_nanos":  23316332,
+                                                                                                                        "breakdown":  {
+                                                                                                                                          "set_min_competitive_score_count":  0,
+                                                                                                                                          "match_count":  0,
+                                                                                                                                          "shallow_advance_count":  0,
+                                                                                                                                          "set_min_competitive_score":  0,
+                                                                                                                                          "next_doc":  22433242,
+                                                                                                                                          "match":  0,
+                                                                                                                                          "score_count":  0,
+                                                                                                                                          "next_doc_count":  290777,
+                                                                                                                                          "compute_max_score_count":  0,
+                                                                                                                                          "compute_max_score":  0,
+                                                                                                                                          "advance":  0,
+                                                                                                                                          "advance_count":  0,
+                                                                                                                                          "score":  0,
+                                                                                                                                          "count_weight_count":  0,
+                                                                                                                                          "build_scorer_count":  33,
+                                                                                                                                          "create_weight":  3948,
+                                                                                                                                          "shallow_advance":  0,
+                                                                                                                                          "count_weight":  0,
+                                                                                                                                          "create_weight_count":  1,
+                                                                                                                                          "build_scorer":  879142
+                                                                                                                                      }
+                                                                                                                    }
+                                                                                                                ]
+                                                                                               }
+                                                                                           ]
+                                                                          }
+                                                                      ],
+                                                            "rewrite_time":  2499547,
+                                                            "collector":  [
+                                                                              {
+                                                                                  "name":  "QueryPhaseCollector",
+                                                                                  "reason":  "search_query_phase",
+                                                                                  "time_in_nanos":  665752998,
+                                                                                  "children":  [
+                                                                                                   {
+                                                                                                       "name":  "SimpleFieldCollector",
+                                                                                                       "reason":  "search_top_hits",
+                                                                                                       "time_in_nanos":  597525278
+                                                                                                   }
+                                                                                               ]
+                                                                              }
+                                                                          ]
+                                                        }
+                                                    ],
+                                       "aggregations":  [
+
+                                                        ],
+                                       "fetch":  {
+                                                     "type":  "fetch",
+                                                     "description":  "",
+                                                     "time_in_nanos":  68388511,
+                                                     "breakdown":  {
+                                                                       "load_stored_fields":  4676019,
+                                                                       "load_source":  1023142,
+                                                                       "load_stored_fields_count":  4,
+                                                                       "next_reader_count":  1,
+                                                                       "load_source_count":  4,
+                                                                       "next_reader":  23106739
+                                                                   },
+                                                     "debug":  {
+                                                                   "stored_fields":  [
+                                                                                         "_id",
+                                                                                         "_routing",
+                                                                                         "_source"
+                                                                                     ]
+                                                               },
+                                                     "children":  [
+                                                                      {
+                                                                          "type":  "FetchFieldsPhase",
+                                                                          "description":  "",
+                                                                          "time_in_nanos":  17508544,
+                                                                          "breakdown":  {
+                                                                                            "process_count":  4,
+                                                                                            "process":  630994,
+                                                                                            "next_reader":  16877550,
+                                                                                            "next_reader_count":  1
+                                                                                        }
+                                                                      },
+                                                                      {
+                                                                          "type":  "FetchSourcePhase",
+                                                                          "description":  "",
+                                                                          "time_in_nanos":  87117,
+                                                                          "breakdown":  {
+                                                                                            "process_count":  4,
+                                                                                            "process":  84702,
+                                                                                            "next_reader":  2415,
+                                                                                            "next_reader_count":  1
+                                                                                        },
+                                                                          "debug":  {
+                                                                                        "fast_path":  4
+                                                                                    }
+                                                                      },
+                                                                      {
+                                                                          "type":  "StoredFieldsPhase",
+                                                                          "description":  "",
+                                                                          "time_in_nanos":  8917,
+                                                                          "breakdown":  {
+                                                                                            "process_count":  4,
+                                                                                            "process":  5821,
+                                                                                            "next_reader":  3096,
+                                                                                            "next_reader_count":  1
+                                                                                        }
+                                                                      }
+                                                                  ]
+                                                 }
+                                   }
+                               ]
+                }
+}
