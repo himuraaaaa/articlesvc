@@ -207,13 +207,28 @@ Remove-Item Env:TEST_DATABASE_URL
 
 ## AI use and review
 
-- Claude was used for idea exploration, initial code/documentation drafts,
-  and architecture trade-offs. Generated code and documentation were reviewed
-  and edited.
+- The initial Go implementation, requirements, and first versions of the
+  migration, seed, and query-plan SQL were written by me without AI. This
+  corrects the earlier README attribution of the initial Go code to Claude.
+- I ran the local setup, tests, data generation, reindex, and Postman checks
+  myself. AI helped troubleshoot some failures; I checked its suggestions
+  against command output and changed the approach when they were wrong.
+- Claude was used to explore architecture trade-offs and help draft
+  documentation. The accepted design is recorded in the ADR above.
 - Copilot was used during Windows setup and troubleshooting. Its initial
   Docker diagnosis was incomplete, and its first proposed SQL fix did not
-  resolve the seed error. The accepted architecture and trade-offs are
-  recorded in the ADR above.
+  resolve the seed error.
+
+### Contributions I made without AI
+
+- Defined the service requirements and the benchmark scenarios: a
+  PostgreSQL-backed article feed, keyword search, a skewed syndication
+  author, duplicate author names, and a 1,000,000-article dataset.
+- Wrote the initial Go implementation and the first versions of the database
+  migration, seed generator, and query-plan SQL.
+- Personally ran the local services, tests, seed, reindex, and API checks;
+  the AI-assisted troubleshooting and final SQL correction are credited
+  separately above.
 
 ### One real AI failure
 
